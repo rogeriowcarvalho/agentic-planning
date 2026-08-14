@@ -7,7 +7,7 @@ This repository includes a small Python script that prints `hello planet`.
 ### Run with uv
 
 ```bash
-uv run /home/runner/work/agentic-planning/agentic-planning/hello_planet.py
+uv run hello_planet.py
 ```
 
 ## History of AI Made Up
